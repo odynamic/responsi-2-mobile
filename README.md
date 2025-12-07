@@ -1,10 +1,10 @@
 **RESPONSI 2 PRAKTIKUM PEMROGRAMAN MOBILE**
 
 **Identitas**
-Nama: Dyah Ghaniya Putri
-NIM: H1D023022
-Shift Baru: F
-Shift Asal: A
+* Nama: Dyah Ghaniya Putri
+* NIM: H1D023022
+* Shift Baru: F
+* Shift Asal: A
 
 ---
 
